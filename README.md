@@ -51,13 +51,13 @@ The pipeline follows the standard RAG flow:
 
 ```
 pdf-rag-chatbot/
-├── app.py              # Streamlit web app (main entry point)
-├── ingest.py           # CLI script: load a PDF and build its vector store
-├── chat.py             # CLI script: ask questions from the terminal (for testing)
-├── requirements.txt    # Python dependencies
-├── .env.example        # Environment variable template
-├── data/                # Place PDF files here for use with ingest.py
-└── vectorstore/         # FAISS indexes are saved here after ingestion
+├── app.py              
+├── ingest.py          
+├── chat.py            
+├── requirements.txt   
+├── .env.example       
+├── data/                
+└── vectorstore/         
 ```
 
 ##  Getting Started
@@ -86,7 +86,7 @@ Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/ap
 GOOGLE_API_KEY=your_google_api_key_here
 ```
 
-### 4. (Optional) Test the pipeline from the terminal
+### 4. Test the pipeline from the terminal
 
 ```bash
 # Ingest a PDF into a vector store
